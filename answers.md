@@ -2,7 +2,7 @@
 
 ชื่อ-สกุล: [ธีปกรณ์ จงจิตต์]
 รหัสนักศึกษา: [67124875]
-ลิงก์ repo: [วางลิงก์ GitHub Repository]
+ลิงก์ repo: [(https://github.com/TeepakornJongjit/lab02_-_-_layout)]
 
 ## Q1 · ลำดับเงื่อนไข
 
